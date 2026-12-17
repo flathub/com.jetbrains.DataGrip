@@ -44,8 +44,8 @@ modules:
       # App binaries - x64
       - type: archive
         strip-components: 0
-        url: https://download.jetbrains.com/datagrip/datagrip-2026.3.1.tar.gz
-        sha256: 84ec5c6425f6e860294f278c6409b0aad3abb190d1ab563b0c5a83b999983c27
+        url: https://download.jetbrains.com/datagrip/datagrip-2026.3.2.tar.gz
+        sha256: 05adb727a8e8fc0ed746c0e2991500bc32ef28d526a0501810ae84d8f23e993e
         only-arches:
           - x86_64
         x-checker-data:
@@ -56,8 +56,8 @@ modules:
       # App binaries - arm64
       - type: archive
         strip-components: 0
-        url: https://download.jetbrains.com/datagrip/datagrip-2026.3.1-aarch64.tar.gz
-        sha256: d1166703a8b0adbf518a4244c1303f13e662e6dcb721b6c4317763d61b49552c
+        url: https://download.jetbrains.com/datagrip/datagrip-2026.3.2-aarch64.tar.gz
+        sha256: 2ca5d4942525dad33aad9dd9c463f38895b4cd62f23d3659f12fab8b4e249cf6
         only-arches:
           - aarch64
         x-checker-data:
